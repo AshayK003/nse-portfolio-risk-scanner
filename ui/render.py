@@ -48,7 +48,7 @@ from ui.dashboard import (
 )
 from ui.export import render_export_section
 from ui.fundamentals import render_fundamentals_section
-from ui.icons import ALERT_TRIANGLE, GITHUB, HEART, icon_html
+from ui.icons import ALERT_TRIANGLE, GITHUB, icon_html
 from ui.news import render_news_section
 
 ACTION_COLORS: dict[str, str] = {
@@ -579,9 +579,7 @@ def render_disclaimer_footer() -> None:
 
     st.markdown(
         f'<div class="app-footer">'
-        f'{icon_html(GITHUB)} Built by <a href="https://github.com/AshayK003">AshayK003</a> · '
-        f"{icon_html(HEART)} "
-        f'<a href="https://chai4.me/ashaykushwaha003">Support on Chai4Me</a>'
+        f'{icon_html(GITHUB)} Built by <a href="https://github.com/AshayK003">AshayK003</a>'
         f"</div>",
         unsafe_allow_html=True,
     )
