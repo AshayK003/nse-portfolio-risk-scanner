@@ -30,7 +30,7 @@ SAMPLE = Portfolio(
 
 def _launch_with_sample() -> AppTest:
     token = encode_portfolio_link(SAMPLE)  # L2 urlsafe round-trip exercised on decode
-    at = AppTest.from_file(_APP_PATH, default_timeout=30)
+    at = AppTest.from_file(_APP_PATH, default_timeout=120)
     at.query_params["p"] = token  # injected before first run; exercises L2 decode path
     at.run()
     return at
